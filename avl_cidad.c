@@ -4,6 +4,7 @@
 #include <time.h>
 
 /* categorias de evento que o sistema suporta */
+int i;
 typedef enum {
     ACIDENTE_TRANSITO   = 1,
     FALHA_SEMAFORO      = 2,
@@ -421,7 +422,7 @@ void carregarDemo(No **raiz) {
         { INCENDIO,            3, "Centro"      },
     };
     int n = sizeof(demo) / sizeof(demo[0]);
-    for (int i = 0; i < n; i++) {
+    for ( i = 0; i < n; i++) {
         int ok = 0;
         int id = gerarID(*raiz);
         *raiz  = inserir(*raiz, id, demo[i].t, demo[i].s, demo[i].r, &ok);
